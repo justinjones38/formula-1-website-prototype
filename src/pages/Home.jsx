@@ -42,11 +42,12 @@ export default function Home() {
     constructorStandings.StandingsLists[0].ConstructorStandings.filter(
       (constructor, index) => index < 5,
     );
+  console.log(findNextEvent)
 
   return (
     <section className={styles.homeSection}>
       <h1 className={styles.homeTitle}>
-        {calendar.season} Season - Round {findNextEvent.round} of{" "}
+        {calendar.season} Season - Round {findNextEvent?.round || calendar.Races.length} of{" "}
         {calendar.Races.length}
       </h1>
 
